@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 640" width="1180" height="640">
+<defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#c6d9d2"/></pattern>
+<linearGradient id="metal"><stop stop-color="#e3af62"/><stop offset=".4" stop-color="#ffe2a3"/><stop offset="1" stop-color="#efaf5b"/></linearGradient></defs>
+<rect width="1180" height="640" rx="22" fill="#eff5f2"/>
+<rect x="24" y="24" width="570" height="592" rx="16" fill="url(#dots)"/>
+<rect x="615" y="28" width="535" height="584" rx="17" fill="#102931"/>
+<g font-family="Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<g fill="#16403d"><text x="50" y="64" font-size="15" font-weight="700" letter-spacing="2">POWERLESS KEYBOARD   /   01</text>
+<text x="48" y="108" font-size="30" font-weight="700">四簧片調音治具</text></g>
+<polygon points="564,455.3 348,581.3 348,576.4 564,450.4" fill="#ccdcd6" stroke="#cfdfd9" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="348,581.3 78,473.3 78,468.4 348,576.4" fill="#cadbd4" stroke="#cfdfd9" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="294,342.4 564,450.4 348,576.4 78,468.4" fill="#d3e1db" stroke="#cfdfd9" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="564,449 348,575 348,547 564,421" fill="#80afa6" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="348,575 78,467 78,439 348,547" fill="#a0c8c1" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="294,313 564,421 348,547 78,439" fill="#d5eae3" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="363,340.6 319.2,366.15 319.2,324.15 363,298.6" fill="#80afa6" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="329.05,370.09 301.45,386.19 301.45,344.19 329.05,328.09" fill="#80afa6" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="301.45,386.19 291.6,382.25 291.6,340.25 301.45,344.19" fill="#a0c8c1" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="291.6,382.25 285.6,385.75 285.6,343.75 291.6,340.25" fill="#80afa6" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="333.87,405.06 306.27,421.16 306.27,379.16 333.87,363.06" fill="#80afa6" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="306.27,421.16 258,401.85 258,359.85 306.27,379.16" fill="#a0c8c1" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="258,401.85 252,405.35 252,363.35 258,359.85" fill="#80afa6" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="324.12,434.2 296.52,450.3 296.52,408.3 324.12,392.2" fill="#80afa6" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="296.52,450.3 224.4,421.45 224.4,379.45 296.52,408.3" fill="#a0c8c1" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="224.4,421.45 218.4,424.95 218.4,382.95 224.4,379.45" fill="#80afa6" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="295.78,455.9 268.19,472 268.19,430 295.78,413.9" fill="#80afa6" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="268.19,472 190.8,441.05 190.8,399.05 268.19,430" fill="#a0c8c1" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="190.8,441.05 147,466.6 147,424.6 190.8,399.05" fill="#80afa6" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="147,466.6 78,439 78,397 147,424.6" fill="#a0c8c1" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="294,271 363,298.6 319.2,324.15 329.05,328.09 301.45,344.19 291.6,340.25 285.6,343.75 333.87,363.06 306.27,379.16 258,359.85 252,363.35 324.12,392.2 296.52,408.3 224.4,379.45 218.4,382.95 295.78,413.9 268.19,430 190.8,399.05 147,424.6 78,397" fill="#b6d6ce" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<ellipse cx="307.5" cy="300" rx="21" ry="10.5" fill="#1a3c42" stroke="#65928c" stroke-width="2"/>
+<ellipse cx="139.5" cy="398" rx="21" ry="10.5" fill="#1a3c42" stroke="#65928c" stroke-width="2"/>
+<path d="M307.5 300V174" stroke="#648983" stroke-width="1.6" stroke-dasharray="5 5"/>
+<path d="M139.5 398V272" stroke="#648983" stroke-width="1.6" stroke-dasharray="5 5"/>
+<path d="M446.4 332.6V430.6" stroke="#60847f" stroke-width="1.5" stroke-dasharray="4 4"/>
+<polygon points="454.8,327.7 438,337.5 438,335.4 454.8,325.6" fill="#9b5c27" stroke="#955e2b" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="438,337.5 243,259.5 243,257.4 438,335.4" fill="#cd8a42" stroke="#955e2b" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="259.8,247.6 454.8,325.6 438,335.4 243,257.4" fill="url(#metal)" stroke="#955e2b" stroke-width="1.25" stroke-linejoin="round"/>
+<circle cx="466.65" cy="340.7" r="13" fill="#724320"/><text x="466.65" y="345.7" font-family="monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#fff6db">A</text><path d="M412.8 352.2V450.2" stroke="#60847f" stroke-width="1.5" stroke-dasharray="4 4"/>
+<polygon points="421.2,347.3 404.4,357.1 404.4,355 421.2,345.2" fill="#9b5c27" stroke="#955e2b" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="404.4,357.1 209.4,279.1 209.4,277 404.4,355" fill="#cd8a42" stroke="#955e2b" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="226.2,267.2 421.2,345.2 404.4,355 209.4,277" fill="url(#metal)" stroke="#955e2b" stroke-width="1.25" stroke-linejoin="round"/>
+<circle cx="433.05" cy="360.3" r="13" fill="#724320"/><text x="433.05" y="365.3" font-family="monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#fff6db">B</text><path d="M379.2 371.8V469.8" stroke="#60847f" stroke-width="1.5" stroke-dasharray="4 4"/>
+<polygon points="387.6,366.9 370.8,376.7 370.8,374.6 387.6,364.8" fill="#9b5c27" stroke="#955e2b" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="370.8,376.7 175.8,298.7 175.8,296.6 370.8,374.6" fill="#cd8a42" stroke="#955e2b" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="192.6,286.8 387.6,364.8 370.8,374.6 175.8,296.6" fill="url(#metal)" stroke="#955e2b" stroke-width="1.25" stroke-linejoin="round"/>
+<circle cx="399.45" cy="379.9" r="13" fill="#724320"/><text x="399.45" y="384.9" font-family="monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#fff6db">D</text><path d="M345.6 391.4V489.4" stroke="#60847f" stroke-width="1.5" stroke-dasharray="4 4"/>
+<polygon points="354,386.5 337.2,396.3 337.2,394.2 354,384.4" fill="#9b5c27" stroke="#955e2b" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="337.2,396.3 142.2,318.3 142.2,316.2 337.2,394.2" fill="#cd8a42" stroke="#955e2b" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="159,306.4 354,384.4 337.2,394.2 142.2,316.2" fill="url(#metal)" stroke="#955e2b" stroke-width="1.25" stroke-linejoin="round"/>
+<circle cx="365.85" cy="399.5" r="13" fill="#724320"/><text x="365.85" y="404.5" font-family="monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#fff6db">U</text><polygon points="363,179.6 319.2,205.15 319.2,171.55 363,146" fill="#175455" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="329.05,209.09 301.45,225.19 301.45,191.59 329.05,175.49" fill="#175455" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="301.45,225.19 291.6,221.25 291.6,187.65 301.45,191.59" fill="#296c6a" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="291.6,221.25 285.6,224.75 285.6,191.15 291.6,187.65" fill="#175455" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="333.87,244.06 306.27,260.16 306.27,226.56 333.87,210.46" fill="#175455" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="306.27,260.16 258,240.85 258,207.25 306.27,226.56" fill="#296c6a" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="258,240.85 252,244.35 252,210.75 258,207.25" fill="#175455" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="324.12,273.2 296.52,289.3 296.52,255.7 324.12,239.6" fill="#175455" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="296.52,289.3 224.4,260.45 224.4,226.85 296.52,255.7" fill="#296c6a" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="224.4,260.45 218.4,263.95 218.4,230.35 224.4,226.85" fill="#175455" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="295.78,294.9 268.19,311 268.19,277.4 295.78,261.3" fill="#175455" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="268.19,311 190.8,280.05 190.8,246.45 268.19,277.4" fill="#296c6a" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="190.8,280.05 147,305.6 147,272 190.8,246.45" fill="#175455" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="147,305.6 78,278 78,244.4 147,272" fill="#296c6a" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="294,118.4 363,146 319.2,171.55 329.05,175.49 301.45,191.59 291.6,187.65 285.6,191.15 333.87,210.46 306.27,226.56 258,207.25 252,210.75 324.12,239.6 296.52,255.7 224.4,226.85 218.4,230.35 295.78,261.3 268.19,277.4 190.8,246.45 147,272 78,244.4" fill="#40867f" stroke="#305c5e" stroke-width="1.25" stroke-linejoin="round"/>
+<ellipse cx="307.5" cy="147.4" rx="21" ry="10.5" fill="#1a3c42" stroke="#65928c" stroke-width="2"/>
+<ellipse cx="139.5" cy="245.4" rx="21" ry="10.5" fill="#1a3c42" stroke="#65928c" stroke-width="2"/>
+<g fill="none" stroke="#376d69" stroke-width="1.5"><path d="M321 144L388 108H428"/><path d="M404 316L463 263H484"/><path d="M380 472L451 534H484"/></g>
+<g fill="#234846" font-size="17" font-weight="600">
+<text x="439" y="114">階梯壓板</text><text x="490" y="269">彈簧鋼</text><text x="493" y="541">底座</text></g>
+<text x="50" y="605" font-size="16" fill="#456662">18 × 18 mm　／　M2 通孔 × 2　／　分解示意</text>
+<g fill="#f6fbf8"><text x="651" y="83" font-weight="700" font-size="27">A 鍵的聲音編碼</text>
+<text x="651" y="121" font-size="17" fill="#adc4c6">每次撥動三片，前兩音共用，第三音標示方向。</text></g>
+<g font-size="16" fill="#b6cbd0"><text x="656" y="179">簧片</text><text x="784" y="179">目標頻率</text><text x="951" y="179">自由長度</text></g><path d="M650 195H1111" stroke="#355057"/>
+ <g fill="#78eaca" font-size="19"><text x="660" y="231" font-weight="700">A</text><text x="690" y="231">識別</text></g>
+ <g font-family="monospace" font-size="21" fill="#f3fafa"><text x="785" y="231">1600 Hz</text><text x="951" y="231">8.743 mm</text></g><path d="M650 254H1111" stroke="#355057"/>
+ <g fill="#ffc77b" font-size="19"><text x="660" y="290" font-weight="700">B</text><text x="690" y="290">識別</text></g>
+ <g font-family="monospace" font-size="21" fill="#f3fafa"><text x="785" y="290">3200 Hz</text><text x="951" y="290">6.182 mm</text></g><path d="M650 313H1111" stroke="#355057"/>
+ <g fill="#c6b1ff" font-size="19"><text x="660" y="349" font-weight="700">D</text><text x="690" y="349">按下</text></g>
+ <g font-family="monospace" font-size="21" fill="#f3fafa"><text x="785" y="349">5800 Hz</text><text x="951" y="349">4.592 mm</text></g><path d="M650 372H1111" stroke="#355057"/>
+ <g fill="#c6b1ff" font-size="19"><text x="660" y="408" font-weight="700">U</text><text x="690" y="408">放開</text></g>
+ <g font-family="monospace" font-size="21" fill="#f3fafa"><text x="785" y="408">6800 Hz</text><text x="951" y="408">4.241 mm</text></g><rect x="648" y="455" width="461" height="74" rx="12" fill="#233f46"/>
+<g font-size="19" font-weight="700" fill="#f6fbf8"><text x="677" y="499">按下　A + B + D</text><text x="905" y="499">放開　A + B + U</text></g>
+<text x="650" y="574" font-size="16" fill="#adc4c6">按鋼片厚度 0.15 mm 估算，裝配後需逐片實測。</text>
+</g></svg>

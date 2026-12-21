@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Powerless Keyboard · 聲學鍵盤實驗室</title>
+  <link rel="stylesheet" href="web/style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap mast">
+      <div class="brand">
+        <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+          <rect width="36" height="36" rx="11" fill="#00695c"/>
+          <path d="M7 16v4m5-9v14m6-19v24m6-18v12m5-8v4" stroke="#d6ffe7" stroke-width="2.7" stroke-linecap="round"/>
+        </svg>Powerless Keyboard
+      </div>
+      <div class="hardware">ANSI 104 <span>／</span> 原型 01</div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <div>
+        <h1>聲學鍵盤實驗室</h1>
+        <p>點選按鍵，觀察三個音峰如何組成一個鍵位訊號。</p>
+      </div>
+      <div class="actions">
+        <button id="sound" aria-pressed="false">開啟試聽</button>
+        <button class="primary" id="demo"><span aria-hidden="true">▶</span> 播放示範</button>
+      </div>
+    </div>
+    <div class="console">
+      <div class="scope">
+        <div class="scope-title"><span><i></i><strong id="source">合成訊號</strong></span>
+          <span id="specMeta">48 kHz · 32 ms</span>
+        </div>
+        <svg id="chart" viewBox="0 0 800 172" role="img" aria-label="聲音頻譜與三個主要頻率"></svg>
+      </div>
+      <div class="readout">
+        <div class="keyRead">
+          <div id="bigKey">A</div>
+          <div><div id="keyCode">KeyA</div><span id="verdict" aria-live="polite">準備中</span></div>
+          <div class="score">相似度<strong id="score">—</strong></div>
+        </div>
+        <div class="tones">
+          <div>識別音 A<b id="tone0">—</b></div>
+          <div>識別音 B<b id="tone1">—</b></div>
+          <div>校驗音 C<b id="tone2">—</b></div>
+        </div>
+      </div>
+    </div>
+    <section class="device">
+      <div class="bar">
+        <div class="switch">
+          <button id="simulation" aria-pressed="true">模擬鍵盤</button>
+          <button id="microphone" aria-pressed="false">麥克風實測</button>
+        </div>
+        <span id="hint">按住可測試組合鍵，放開會產生另一組聲音。</span>
+      </div>
+      <div id="micPanel" hidden>
+        <div class="micRow">
+          <button id="mic" class="primary">啟動麥克風</button>
+          <span id="micInfo" role="status">只在本機辨識自製簧片的三音碼。請使用系統預設的專用麥克風。</span>
+        </div>
+        <div class="micRow">
+          <label>校準目標 <select id="target" aria-label="校準目標"></select></label>
+          <select id="task" aria-label="收音用途"><option value="decode">三音辨識</option><option value="tune">單片調音</option></select>
+          <select id="reed" aria-label="簧片" hidden><option value="0">識別音 A</option><option value="1">識別音 B</option><option value="2">按下 D</option><option value="3">放開 U</option></select>
+          <select id="edge" aria-label="校準動作"><option value="down">按下</option><option value="up">放開</option></select>
+          <button id="learn" disabled>加入上一筆樣本</button><span id="tuneInfo" role="status" hidden></span><span id="learnInfo">僅保留頻譜特徵，重新整理即清除。</span>
+        </div>
+      </div>
+      <div class="scroll"><div id="keyboard" aria-label="104 鍵聲學鍵盤"></div></div>
+      <div class="editor">
+        <span class="editorLabel">試打區</span>
+        <output id="typing" aria-live="polite"></output>
+        <button id="clear">清除</button>
+      </div>
+      <div class="foot"><span id="eventLog">等待測試</span><span>僅在此頁顯示，不會送出系統按鍵。</span></div>
+    </section>
+    <details>
+      <summary>無電鍵盤怎麼發聲？</summary>
+      <div class="notes">
+        <div><b>01　手指提供能量</b><p>每鍵四片鋼簧。按下撥動 A、B、D，放開撥動 A、B、U。兩組訊號共用前兩個音，第三音標記方向並校驗。</p></div>
+        <div><b>02　空氣傳輸訊號</b><p>電腦供電的 USB 麥克風接收 1.6–7.6 kHz 音訊。初次實測建議放在試驗件前方 15 cm，關閉降噪與增益自動調整。</p></div>
+        <div><b>03　本機辨識</b><p>用頻譜的近鄰分類與校驗碼交叉檢查。碰到疊音可能漏鍵或誤判。建議先隔 100 ms 測試，按住超過 3 秒將自動解除。</p></div>
+      </div>
+    </details>
+    <details id="energy">
+      <summary>壓電取電夠用嗎？試算一次按鍵的能量</summary>
+      <p>假設彈簧回程也取自這一次按壓。調整參數，估算送出按下與放開兩次訊號所需的總能量。</p>
+      <div class="budget">
+        <div class="sliders">
+          <label>平均按壓力 <b id="forceValue"></b><input type="range" min="0.2" max="2" step="0.05" value="0.5" id="force"></label>
+          <label>鍵程 <b id="travelValue"></b><input type="range" min="1" max="5" step="0.1" value="3" id="travel"></label>
+          <label>機械能轉為負載電能的比例 <b id="effValue"></b><input type="range" min="0" max="15" step="0.1" value="2" id="eff"></label>
+          <label>每次發訊總耗能 <b id="costValue"></b><input type="range" min="5" max="120" step="0.25" value="24.75" id="cost"></label>
+        </div>
+        <div>
+          <div class="compare">負載可用電能 <b id="harvest"></b><div><span id="harvestBar"></span></div></div>
+          <div class="compare">兩次發訊需求 <b id="required"></b><div><span id="requiredBar"></span></div></div>
+          <strong id="balance" role="status"></strong>
+          <p id="threshold"></p>
+        </div>
+      </div>
+      <p class="assume">預設值為假設。每次發訊估算為 2.5 V × 5 mA × 1.5 ms 加上啟動與掃描 6 µJ。總量足夠仍需分別驗證冷啟動、回程取電、峰值電流與重送。沒有計入待機漏電。</p>
+    </details>
+    <footer>研究原型 · 初始畫面為 A 鍵合成音。相似度不代表正確率。實體聲學性能尚待量測。</footer>
+  </main>
+  <script src="web/layout.js"></script>
+  <script src="web/decoder.js"></script>
+  <script src="web/budget.js"></script>
+  <script src="web/app.js"></script>
+</body>
+</html>

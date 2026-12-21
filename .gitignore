@@ -1,0 +1,8 @@
+PowerlessKeyboard.html
+*.wav
+*.flac
+*.mp3
+*.webm
+*.ogg
+.DS_Store
+build/
